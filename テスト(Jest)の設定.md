@@ -8,6 +8,7 @@ Jest は create-react-app で作成したプロジェクトなら同梱されて
 
 # react-test-renderer　のインストール
 スナップショットテストを行うには`react-test-renderer`が別途必要なので、下記コマンドでインストールする。
+
 `npm install --save-dev react-test-renderer`
 
 ### 参考文献 
